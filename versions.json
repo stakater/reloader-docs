@@ -2,9 +2,7 @@
   {
     "version": "renovate-1.4-stakater-.github-0.x",
     "title": "renovate-1.4-stakater-.github-0.x",
-    "aliases": [
-      "latest"
-    ]
+    "aliases": []
   },
   {
     "version": "renovate-main-stakater-vale-package-0.x",
@@ -49,7 +47,9 @@
   {
     "version": "ci-docs-target-pull-request",
     "title": "ci-docs-target-pull-request",
-    "aliases": []
+    "aliases": [
+      "latest"
+    ]
   },
   {
     "version": "abaziz-patch-1",
