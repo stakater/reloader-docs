@@ -45,13 +45,6 @@
     "aliases": []
   },
   {
-    "version": "ci-docs-target-pull-request",
-    "title": "ci-docs-target-pull-request",
-    "aliases": [
-      "latest"
-    ]
-  },
-  {
     "version": "abaziz-patch-1",
     "title": "abaziz-patch-1",
     "aliases": []
