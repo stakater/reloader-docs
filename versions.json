@@ -45,13 +45,6 @@
     "aliases": []
   },
   {
-    "version": "chore-bump-theme-reo-consent",
-    "title": "chore-bump-theme-reo-consent",
-    "aliases": [
-      "latest"
-    ]
-  },
-  {
     "version": "abaziz-patch-1",
     "title": "abaziz-patch-1",
     "aliases": []
